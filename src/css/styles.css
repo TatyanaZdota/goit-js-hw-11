@@ -8,7 +8,6 @@
 }
 body {
   margin: 0;
-  font-family: system-ui, sans-serif;
   background-color: blanchedalmond;
   padding: 20px;
 }
@@ -34,7 +33,6 @@ img {
 }
 a {
   text-decoration: none;
-  color: currentColor;
 }
 /*form------------------------------------------------*/
 .form {
@@ -68,7 +66,7 @@ a {
 .form button:focus {
   background-color: #6c8cff;
 }
-/*form------------------------------------------------*/
+/*gallery------------------------------------------------*/
 .gallery {
   display: flex;
   flex-wrap: wrap;
@@ -86,7 +84,6 @@ a {
 }
 .gallery-link {
   display: block;
-
   height: 152px;
   overflow: hidden;
 }
@@ -94,10 +91,8 @@ a {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  transition: transform 250ms ease;
 }
 
-/* Нижня панель з показниками */
 .gallery-info {
   display: flex;
   justify-content: space-around;
