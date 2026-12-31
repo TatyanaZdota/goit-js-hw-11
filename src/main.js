@@ -21,8 +21,8 @@ formEl.addEventListener('submit', event => {
     });
     return;
   }
-  showLoader();
   clearGallery();
+  showLoader();
 
   getImagesByQuery(query)
     .then(hits => {
